@@ -24,7 +24,7 @@ public class ATM {
         }while(retry<3 && pin!=1234);
         if(pin==1234) {
         	int choice;
-        	int balance = 500;
+        	
         
         do {
         	System.out.println("Успешен вход!");
@@ -41,7 +41,7 @@ public class ATM {
             
             switch(choice) {
             case 1:
-            		System.out.println(balance);
+            		System.out.println(Main.balance);
             		break;
             }
             
