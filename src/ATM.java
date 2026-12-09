@@ -33,10 +33,11 @@ public class ATM {
 	        }while(retry<3 && pin!=PIN);
 	        if(pin==PIN) {
 	        	int choice;
+	        	System.out.println("Успешен вход!");
 	        	
 	        
 	        do {
-	        	System.out.println("Успешен вход!");
+	        
 	        	
 	        	System.out.println("\n===== MINIBANK =====");
 	            System.out.println("1. Check balance");
@@ -49,6 +50,9 @@ public class ATM {
 	            choice = input.nextInt();
 	            
 	            switch(choice) {
+	            case 0:
+	                System.out.println("Успешно излизане!");
+	                return;
 	            case 1:
 	            		System.out.println(Main.balance);
 	            		break;
@@ -66,6 +70,7 @@ public class ATM {
 	            		withdraw= input.nextDouble();
 	            		Main.balance= Main.balance - withdraw;
 	            		System.out.println("Your current balance is: " + Main.balance);
+	            		break;
 	            		
 	            		
 	            case 4:
@@ -78,6 +83,9 @@ public class ATM {
 	            		
 	            		}while(PIN<1000 || PIN>9999);
 	            		System.out.println("Your new pin is: " + PIN);
+	            		break;
+	            		
+	            
 	            		
 	            		
 	            
@@ -85,6 +93,7 @@ public class ATM {
 	    
             
         }while(choice!=0 &&choice!=4);
+	    
         
         
         }
