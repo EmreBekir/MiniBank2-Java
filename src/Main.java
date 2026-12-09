@@ -4,6 +4,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String choice;
+        double balance = 1000;
 
         do {
             System.out.println("\n===== MINIBANK =====");
@@ -41,5 +42,6 @@ public class Main {
         } while (!choice.equals("0"));
 
         sc.close();
+        
     }
 }

@@ -8,7 +8,7 @@ public class Transfers {
         System.out.println("=====MiniBank - Transfers====");
         
         
-        double balance = 1000;
+        double balance.main(args);
         double amount;
         double fee=0;
         double total;
