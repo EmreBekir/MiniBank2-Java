@@ -2,7 +2,10 @@ import java.util.Scanner;
 
 public class ATM {
     public static void main(String[] args) {
-    		Scanner input1 = new Scanner(System.in);
+    		Scanner input = new Scanner(System.in);
+    		double deposit;
+    		double withdraw;
+    		int PIN =1234; 
     		
         System.out.println("MiniBank - ATM");
         System.out.println(" ");
@@ -11,7 +14,7 @@ public class ATM {
         do {
 	        System.out.println("ПИН код:1234");
 	        System.out.print("Моля,въведете ПИН: ");
-	        pin = input1.nextInt();
+	        pin = input.nextInt();
 	        
 	        if(pin!=1234) {
 	        		retry++;
@@ -21,8 +24,8 @@ public class ATM {
 	        if(retry>2) {
 	        	System.out.println("Вашият достъп е блокиран!");
 	        }
-        }while(retry<3 && pin!=1234);
-        if(pin==1234) {
+        }while(retry<3 && pin!=PIN);
+        if(pin==PIN) {
         	int choice;
         	
         
@@ -37,15 +40,34 @@ public class ATM {
             System.out.println("0. Logout");
             System.out.print("Choose option: ");
             
-            choice = input1.nextInt();
+            choice = input.nextInt();
             
             switch(choice) {
             case 1:
             		System.out.println(Main.balance);
             		break;
+            
+	        case 2:
+		    		System.out.println("Deposit an amount: ");
+		    		deposit = input.nextDouble();
+		    		Main.balance = Main.balance + deposit;
+		    		System.out.println("Your new balance is: " + Main.balance);
+		    		break;
+		    
+            case 3:
+            		System.out.println("Withdraw an amount: ");
+            		withdraw= input.nextDouble();
+            		Main.balance= Main.balance - withdraw;
+            		System.out.println("Your current balance is: " + Main.balance);
+            		
+            case 4:
+            		System.out.println("Change your pin: ");
+            		PIN = input.nextInt();
+            		System.out.println("Your new pin is: " + PIN);
+            		
+            		
+            
             }
-            
-            
             
         }while(choice==0);
         
