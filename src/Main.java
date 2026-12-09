@@ -1,11 +1,19 @@
 import java.util.Scanner;
 
+
+
 public class Main {
+	public static double balance = 1000;
+	
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String choice;
+<<<<<<< HEAD
         double balance = 1000;
 
+=======
+        
+>>>>>>> branch 'main' of https://github.com/EmreBekir/MiniBank2-Java.git
         do {
             System.out.println("\n===== MINIBANK =====");
             System.out.println("1. Loans");
