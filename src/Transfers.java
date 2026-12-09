@@ -8,11 +8,7 @@ public class Transfers {
         System.out.println("=====MiniBank - Transfers====");
         
         
-<<<<<<< HEAD
-        double balance.main(args);
-=======
         double balance = Main.balance;
->>>>>>> branch 'main' of https://github.com/EmreBekir/MiniBank2-Java.git
         double amount;
         double fee=0;
         double total;
