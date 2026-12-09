@@ -5,7 +5,7 @@ public class ATM {
     		Scanner input = new Scanner(System.in);
     		double deposit;
     		double withdraw;
-    		int PIN =1234;
+    		
     		
     		
     		
@@ -18,11 +18,11 @@ public class ATM {
 	        int retry = 0;
 	        int pin;
 	        do {
-		        System.out.println("ПИН код: "+ PIN);
+		        System.out.println("ПИН код: "+ Main.PIN);
 		        System.out.print("Моля,въведете ПИН: ");
 		        pin = input.nextInt();
 		        
-		        if(pin!=PIN) {
+		        if(pin!=Main.PIN) {
 		        		retry++;
 		        		System.out.println("Грешен ПИН! Остават ви " +(3-retry)+ " опита.");
 		        		
@@ -30,8 +30,8 @@ public class ATM {
 		        if(retry>2) {
 		        	System.out.println("Вашият достъп е блокиран!");
 		        }
-	        }while(retry<3 && pin!=PIN);
-	        if(pin==PIN) {
+	        }while(retry<3 && pin!=Main.PIN);
+	        if(pin==Main.PIN) {
 	        	int choice;
 	        	System.out.println("Успешен вход!");
 	        	
@@ -76,14 +76,18 @@ public class ATM {
 	            case 4:
 	            		do {
 	            		System.out.println("Change your pin: ");
-	            		PIN = input.nextInt();
-	            		if (PIN < 1000 || PIN > 9999) {
+	            		Main.PIN = input.nextInt();
+	            		if (Main.PIN < 1000 || Main.PIN > 9999) {
 	            	        System.out.println("PIN must contain 4 digits!");
 	            	    		}
 	            		
-	            		}while(PIN<1000 || PIN>9999);
-	            		System.out.println("Your new pin is: " + PIN);
+	            		}while(Main.PIN<1000 || Main.PIN>9999);
+	            		System.out.println("Your new pin is: " + Main.PIN);
 	            		break;
+	            		
+	            default:
+	                System.out.println("Invalid option!");
+	                break;
 	            		
 	            
 	            		
@@ -98,12 +102,13 @@ public class ATM {
         
         }
         	
-        
+	        input.close();  
         	
     		} 
         
         
-        
+      
         
     }
+    
 }

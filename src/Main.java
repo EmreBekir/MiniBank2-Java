@@ -4,9 +4,11 @@ import java.util.Scanner;
 
 public class Main {
     public static double balance = 1000;
-
+    public static int PIN =1234;
+    public static Scanner sc = new Scanner(System.in);
+    
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        
         String choice;
 
         do {
